@@ -3,7 +3,7 @@
 
 baseURL = "https://io-oi.me/"
 title = "reuixiy"
-languageCode = "zh-hant"
+locale = "zh-hant"
 hasCJKLanguage = true
 # 版權資訊（支援 Markdown）
 copyright = "在保留本文作者及本文連結的前提下，非商業用途隨意轉載分享。"
@@ -1584,7 +1584,7 @@ uglyURLs = false
 
 # 中文
 [languages.zh-hant]
-    languageName = "中文"
+    label = "中文"
     contentDir = "content/zh"
     weight = 1
 [languages.zh-hant.params]
@@ -1592,10 +1592,10 @@ uglyURLs = false
 
 # 英文
 [languages.en]
-    languageName = "English"
+    label = "English"
     contentDir = "content/en"
     weight = 2
-    languageCode = "en"
+    locale = "en"
     hasCJKLanguage = false
     copyright = "[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.en)"
 [languages.en.taxonomies]

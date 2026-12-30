@@ -3,7 +3,7 @@
         <div class="main-inner">
             <article class="content post">
                 <h1 class="post-title">{{ .Title }}</h1>
-                {{ with .Params.description }}
+                {{ with .Description }}
                     {{- $raw := . -}}
                     <div class="post-description">{{ partial "utils/markdownify.html" (dict "$" $ "raw" $raw "isContent" false) }}</div>
                 {{ end }}
